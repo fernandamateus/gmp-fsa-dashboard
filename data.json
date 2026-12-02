@@ -2,7 +2,7 @@
   "source_page": "https://www.gmpplus.org/feed-certification-scheme/scheme-documents/fsa-requirements/",
   "news_page": "https://www.gmpplus.org/publications/news/",
   "scope": "Todos os documentos R e TS da pagina GMP+ FSA Requirements (cobertura completa, com destaque para os de transporte)",
-  "last_checked": "2026-11-04",
+  "last_checked": "2026-12-02",
   "documents": [
     {
       "id": "r10",
@@ -73,7 +73,7 @@
       "code": "TS1.7",
       "title": "Monitoring - Aflatoxin risk classification list",
       "category": "Monitoramento / listas",
-      "version": "22.10.2026",
+      "version": "19.11.2026",
       "view_url": "https://www.gmpplus.org/feed-certification-scheme/scheme-documents/fsa-requirements/aflatoxine-b1-protocol/"
     },
     {
@@ -221,9 +221,47 @@
       "old_version": "15.09.2026",
       "new_version": "22.10.2026",
       "detected_at": "2026-11-04"
+    },
+    {
+      "id": "aflatoxine-b1-protocol",
+      "code": "TS1.7",
+      "title": "Monitoring - Aflatoxin risk classification list",
+      "old_version": "22.10.2026",
+      "new_version": "19.11.2026",
+      "detected_at": "2026-12-02"
     }
   ],
   "news_items": [
+    {
+      "url": "https://www.gmpplus.org/publications/news/gmpplus-international-publishes-tariffs-for-2027/",
+      "title": "GMP+ International publishes tariffs for 2027",
+      "date_published": "2026-11-30"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/welcome-bm-certification-sia-as-a-new-gmpplus-accepted-certification-body/",
+      "title": "Welcome BM Certification SIA as a new GMP+ accepted Certification Body",
+      "date_published": "2026-11-30"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/join-gmpplus-international-at-prague-karlsbourse-2027-celebrate-35-years-of-trust-stronger-together/",
+      "title": "Join GMP+ International at Prague Karlsbourse 2027 – Celebrate 35 Years of Trust, Stronger together",
+      "date_published": "2026-11-30"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/feed-legislation-is-moving-to-the-gmpplus-platform/",
+      "title": "Feed Legislation is moving to the GMP+ platform",
+      "date_published": "2026-11-30"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/find-gmpplus-information-faster-with-our-new-ai-based-search-agent/",
+      "title": "Find GMP+ information faster with our new AI-based search agent",
+      "date_published": "2026-11-30"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/afla-b1-november-2026/",
+      "title": "Protocol Monitoring Aflatoxin B1 in maize and by-products of maize",
+      "date_published": "2026-11-19"
+    },
     {
       "url": "https://www.gmpplus.org/publications/news/last-reminder-share-your-feedback-with-us/",
       "title": "Last reminder: share your feedback with us",
@@ -238,6 +276,11 @@
       "url": "https://www.gmpplus.org/publications/news/afla-b1-october-2026/",
       "title": "Protocol Monitoring Aflatoxin B1 in maize and by-products of maize",
       "date_published": "2026-10-22"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/aflatoxin-b1-increased-attention-needed-for-new-harvest/",
+      "title": "Aflatoxin B1: increased attention needed for new harvest",
+      "date_published": "2026-10-21"
     },
     {
       "url": "https://www.gmpplus.org/publications/news/temporary-low-water-measures-extended-until-31-december-2026/",
@@ -283,11 +326,6 @@
       "url": "https://www.gmpplus.org/publications/news/please-be-aware-of-an-unauthorised-gmpplus-fsa-certificate/",
       "title": "Please be aware of an unauthorised GMP+ FSA certificate",
       "date_published": "2026-09-10"
-    },
-    {
-      "url": "https://www.gmpplus.org/publications/news/temporary-measures-due-to-low-water-levels/",
-      "title": "Temporary measures due to low water levels in European rivers and canals",
-      "date_published": "2026-08-13"
     }
   ],
   "news_log": [
@@ -370,6 +408,34 @@
     {
       "url": "https://www.gmpplus.org/publications/news/the-first-company-to-be-certified-under-gmpplus-mi57-feed-lca/",
       "detected_at": "2026-11-04"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/gmpplus-international-publishes-tariffs-for-2027/",
+      "detected_at": "2026-12-02"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/welcome-bm-certification-sia-as-a-new-gmpplus-accepted-certification-body/",
+      "detected_at": "2026-12-02"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/join-gmpplus-international-at-prague-karlsbourse-2027-celebrate-35-years-of-trust-stronger-together/",
+      "detected_at": "2026-12-02"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/feed-legislation-is-moving-to-the-gmpplus-platform/",
+      "detected_at": "2026-12-02"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/find-gmpplus-information-faster-with-our-new-ai-based-search-agent/",
+      "detected_at": "2026-12-02"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/afla-b1-november-2026/",
+      "detected_at": "2026-12-02"
+    },
+    {
+      "url": "https://www.gmpplus.org/publications/news/aflatoxin-b1-increased-attention-needed-for-new-harvest/",
+      "detected_at": "2026-12-02"
     }
   ]
 }
